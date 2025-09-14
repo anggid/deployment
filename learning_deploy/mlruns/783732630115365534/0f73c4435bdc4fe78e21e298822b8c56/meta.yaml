@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/0f73c4435bdc4fe78e21e298822b8c56/artifacts
+end_time: 1757804810623
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 0f73c4435bdc4fe78e21e298822b8c56
+run_name: fun-toad-345
+run_uuid: 0f73c4435bdc4fe78e21e298822b8c56
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757804802106
+status: 3
+tags: []
+user_id: root

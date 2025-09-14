@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/869e6477832a4411a6b6aca1aa06d1c4/artifacts
+end_time: 1757808953795
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 869e6477832a4411a6b6aca1aa06d1c4
+run_name: stylish-horse-252
+run_uuid: 869e6477832a4411a6b6aca1aa06d1c4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757808945383
+status: 3
+tags: []
+user_id: root

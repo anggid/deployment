@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/7dc392e8001e440596dd50136f252778/artifacts
+end_time: 1757805020726
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 7dc392e8001e440596dd50136f252778
+run_name: whimsical-fly-864
+run_uuid: 7dc392e8001e440596dd50136f252778
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757805011888
+status: 3
+tags: []
+user_id: root

@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/f9e10d28b27d45b380d6c25985f185e7/artifacts
+end_time: 1757808032175
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: f9e10d28b27d45b380d6c25985f185e7
+run_name: likeable-swan-483
+run_uuid: f9e10d28b27d45b380d6c25985f185e7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757808022366
+status: 3
+tags: []
+user_id: root

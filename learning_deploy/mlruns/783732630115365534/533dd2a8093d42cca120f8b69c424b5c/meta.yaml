@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/533dd2a8093d42cca120f8b69c424b5c/artifacts
+end_time: 1757807878760
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 533dd2a8093d42cca120f8b69c424b5c
+run_name: sincere-steed-92
+run_uuid: 533dd2a8093d42cca120f8b69c424b5c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757807871914
+status: 3
+tags: []
+user_id: root

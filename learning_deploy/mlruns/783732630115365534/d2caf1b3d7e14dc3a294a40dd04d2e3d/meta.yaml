@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/d2caf1b3d7e14dc3a294a40dd04d2e3d/artifacts
+end_time: 1757806905964
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: d2caf1b3d7e14dc3a294a40dd04d2e3d
+run_name: adaptable-trout-589
+run_uuid: d2caf1b3d7e14dc3a294a40dd04d2e3d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757806897724
+status: 3
+tags: []
+user_id: root

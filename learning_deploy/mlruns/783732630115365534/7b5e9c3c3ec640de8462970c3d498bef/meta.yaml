@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/7b5e9c3c3ec640de8462970c3d498bef/artifacts
+end_time: 1757805020974
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 7b5e9c3c3ec640de8462970c3d498bef
+run_name: sedate-stag-113
+run_uuid: 7b5e9c3c3ec640de8462970c3d498bef
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757805011888
+status: 3
+tags: []
+user_id: root

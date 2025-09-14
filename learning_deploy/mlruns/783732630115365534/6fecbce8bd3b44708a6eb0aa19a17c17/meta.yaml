@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/6fecbce8bd3b44708a6eb0aa19a17c17/artifacts
+end_time: 1757808212424
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 6fecbce8bd3b44708a6eb0aa19a17c17
+run_name: unruly-donkey-224
+run_uuid: 6fecbce8bd3b44708a6eb0aa19a17c17
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757808204320
+status: 3
+tags: []
+user_id: root

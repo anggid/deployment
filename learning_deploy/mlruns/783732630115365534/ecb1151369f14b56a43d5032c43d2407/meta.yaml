@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/ecb1151369f14b56a43d5032c43d2407/artifacts
+end_time: 1757805659603
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: ecb1151369f14b56a43d5032c43d2407
+run_name: upbeat-cow-270
+run_uuid: ecb1151369f14b56a43d5032c43d2407
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757805651022
+status: 3
+tags: []
+user_id: root

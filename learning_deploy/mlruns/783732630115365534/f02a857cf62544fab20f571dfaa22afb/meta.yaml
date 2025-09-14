@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/f02a857cf62544fab20f571dfaa22afb/artifacts
+end_time: 1757805977589
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: f02a857cf62544fab20f571dfaa22afb
+run_name: nosy-dog-542
+run_uuid: f02a857cf62544fab20f571dfaa22afb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757805968671
+status: 3
+tags: []
+user_id: root

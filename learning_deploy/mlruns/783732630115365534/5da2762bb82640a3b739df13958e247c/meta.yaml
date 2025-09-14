@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/5da2762bb82640a3b739df13958e247c/artifacts
+end_time: 1757800663185
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 5da2762bb82640a3b739df13958e247c
+run_name: sincere-dolphin-880
+run_uuid: 5da2762bb82640a3b739df13958e247c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757800652669
+status: 3
+tags: []
+user_id: root

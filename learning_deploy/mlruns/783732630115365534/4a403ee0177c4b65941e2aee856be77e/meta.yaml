@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/4a403ee0177c4b65941e2aee856be77e/artifacts
+end_time: 1757807878535
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 4a403ee0177c4b65941e2aee856be77e
+run_name: bald-doe-957
+run_uuid: 4a403ee0177c4b65941e2aee856be77e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757807871914
+status: 3
+tags: []
+user_id: root

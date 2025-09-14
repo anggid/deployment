@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/d07517530a774174951338f59218f60a/artifacts
+end_time: 1757805659361
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: d07517530a774174951338f59218f60a
+run_name: thoughtful-vole-546
+run_uuid: d07517530a774174951338f59218f60a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757805651022
+status: 3
+tags: []
+user_id: root

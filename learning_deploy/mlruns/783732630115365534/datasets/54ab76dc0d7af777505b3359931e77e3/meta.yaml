@@ -1,0 +1,23 @@
+digest: bd7d1784
+name: dataset
+profile: '{"num_rows": 114, "num_elements": 3420}'
+schema: '{"mlflow_colspec": [{"type": "double", "name": "radius_mean"}, {"type": "double",
+  "name": "texture_mean"}, {"type": "double", "name": "perimeter_mean"}, {"type":
+  "double", "name": "area_mean"}, {"type": "double", "name": "smoothness_mean"}, {"type":
+  "double", "name": "compactness_mean"}, {"type": "double", "name": "concavity_mean"},
+  {"type": "double", "name": "concave points_mean"}, {"type": "double", "name": "symmetry_mean"},
+  {"type": "double", "name": "fractal_dimension_mean"}, {"type": "double", "name":
+  "radius_se"}, {"type": "double", "name": "texture_se"}, {"type": "double", "name":
+  "perimeter_se"}, {"type": "double", "name": "area_se"}, {"type": "double", "name":
+  "smoothness_se"}, {"type": "double", "name": "compactness_se"}, {"type": "double",
+  "name": "concavity_se"}, {"type": "double", "name": "concave points_se"}, {"type":
+  "double", "name": "symmetry_se"}, {"type": "double", "name": "fractal_dimension_se"},
+  {"type": "double", "name": "radius_worst"}, {"type": "double", "name": "texture_worst"},
+  {"type": "double", "name": "perimeter_worst"}, {"type": "double", "name": "area_worst"},
+  {"type": "double", "name": "smoothness_worst"}, {"type": "double", "name": "compactness_worst"},
+  {"type": "double", "name": "concavity_worst"}, {"type": "double", "name": "concave
+  points_worst"}, {"type": "double", "name": "symmetry_worst"}, {"type": "double",
+  "name": "fractal_dimension_worst"}]}'
+source: '{"tags": {"mlflow.user": "root", "mlflow.source.name": "/usr/local/bin/uvicorn",
+  "mlflow.source.type": "LOCAL"}}'
+source_type: code

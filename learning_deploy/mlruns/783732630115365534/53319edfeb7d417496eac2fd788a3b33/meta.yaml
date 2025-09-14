@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/53319edfeb7d417496eac2fd788a3b33/artifacts
+end_time: 1757807855080
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 53319edfeb7d417496eac2fd788a3b33
+run_name: bright-lark-965
+run_uuid: 53319edfeb7d417496eac2fd788a3b33
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757807848059
+status: 3
+tags: []
+user_id: root

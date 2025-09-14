@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/9cecb3f4f33a45d0a270aa7f98cd40ae/artifacts
+end_time: 1757808212424
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 9cecb3f4f33a45d0a270aa7f98cd40ae
+run_name: handsome-gull-717
+run_uuid: 9cecb3f4f33a45d0a270aa7f98cd40ae
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757808204320
+status: 3
+tags: []
+user_id: root

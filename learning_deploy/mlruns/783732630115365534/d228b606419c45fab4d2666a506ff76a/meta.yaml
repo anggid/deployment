@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/d228b606419c45fab4d2666a506ff76a/artifacts
+end_time: 1757798141614
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: d228b606419c45fab4d2666a506ff76a
+run_name: unruly-asp-955
+run_uuid: d228b606419c45fab4d2666a506ff76a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757798131901
+status: 3
+tags: []
+user_id: root

@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/44936feeef8444df9034c0b4dfe95236/artifacts
+end_time: 1757804810623
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 44936feeef8444df9034c0b4dfe95236
+run_name: peaceful-lark-344
+run_uuid: 44936feeef8444df9034c0b4dfe95236
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757804802106
+status: 3
+tags: []
+user_id: root

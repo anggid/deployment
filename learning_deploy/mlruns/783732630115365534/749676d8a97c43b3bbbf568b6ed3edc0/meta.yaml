@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/749676d8a97c43b3bbbf568b6ed3edc0/artifacts
+end_time: 1757807479884
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 749676d8a97c43b3bbbf568b6ed3edc0
+run_name: nimble-trout-913
+run_uuid: 749676d8a97c43b3bbbf568b6ed3edc0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757807471511
+status: 3
+tags: []
+user_id: root

@@ -1,0 +1,37 @@
+services:
+  api:
+    build: ./api
+    container_name: classification-api
+    ports:
+      - "${API_PORT}:8000"
+    volumes:
+      - ./models:/app/models
+      - ./mlruns:/app/mlruns
+      - ./data:/app/data
+    depends_on:
+      - mlflow
+    environment:
+      - API_PORT=${API_PORT}
+      - MLFLOW_TRACKING_URI=http://mlflow:${MLFLOW_PORT}
+
+  mlflow:
+    build: ./mlflow   # Jika pakai Dockerfile di mlflow, atau bisa ganti image: mlflow:2.9.1
+    container_name: classification-mlflow
+    ports:
+      - "${MLFLOW_PORT}:${MLFLOW_PORT}"
+    volumes:
+      - ./mlruns:/app/mlruns
+    environment:
+      - MLFLOW_TRACKING_URI=file:/app/mlruns
+
+  jenkins:
+    build: ./jenkins
+    container_name: classification-jenkins
+    ports:
+      - "${JENKINS_PORT}:8080"
+    volumes:
+      - jenkins_home:/var/jenkins_home
+      - /var/run/docker.sock:/var/run/docker.sock
+
+volumes:
+  jenkins_home:

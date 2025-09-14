@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/ecfad8eda64d40b1b185a772cbde7c11/artifacts
+end_time: 1757807878535
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: ecfad8eda64d40b1b185a772cbde7c11
+run_name: worried-goat-512
+run_uuid: ecfad8eda64d40b1b185a772cbde7c11
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757807871914
+status: 3
+tags: []
+user_id: root

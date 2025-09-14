@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/e943a7810190445cb726ec97eeae292c/artifacts
+end_time: 1757804418088
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: e943a7810190445cb726ec97eeae292c
+run_name: intrigued-pug-61
+run_uuid: e943a7810190445cb726ec97eeae292c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757804408019
+status: 3
+tags: []
+user_id: root

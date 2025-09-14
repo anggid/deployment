@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/95f492b464064474bf4b2dc07392750d/artifacts
+end_time: 1757806135040
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 95f492b464064474bf4b2dc07392750d
+run_name: rogue-shad-627
+run_uuid: 95f492b464064474bf4b2dc07392750d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757806125997
+status: 3
+tags: []
+user_id: root

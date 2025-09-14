@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/f76a97394bab451c85cabd4b470fa706/artifacts
+end_time: 1757808212424
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: f76a97394bab451c85cabd4b470fa706
+run_name: omniscient-snipe-886
+run_uuid: f76a97394bab451c85cabd4b470fa706
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757808204320
+status: 3
+tags: []
+user_id: root

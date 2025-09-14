@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/888c9aa314764f3da2115e4a8d6294d7/artifacts
+end_time: 1757805659361
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 888c9aa314764f3da2115e4a8d6294d7
+run_name: lyrical-cow-598
+run_uuid: 888c9aa314764f3da2115e4a8d6294d7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757805651022
+status: 3
+tags: []
+user_id: root

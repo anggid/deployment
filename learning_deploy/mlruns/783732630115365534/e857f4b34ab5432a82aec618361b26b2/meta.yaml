@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/e857f4b34ab5432a82aec618361b26b2/artifacts
+end_time: 1757806135040
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: e857f4b34ab5432a82aec618361b26b2
+run_name: adorable-seal-927
+run_uuid: e857f4b34ab5432a82aec618361b26b2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757806125997
+status: 3
+tags: []
+user_id: root

@@ -1,0 +1,10 @@
+digest: 4cdf68ea
+name: dataset
+profile: '{"num_rows": 800, "num_elements": 5600}'
+schema: '{"mlflow_colspec": [{"type": "long", "name": "jenis_kelamin_0"}, {"type":
+  "long", "name": "jenis_kelamin_1"}, {"type": "long", "name": "kota_0"}, {"type":
+  "long", "name": "kota_1"}, {"type": "long", "name": "pendapatan"}, {"type": "long",
+  "name": "lama_tinggal"}, {"type": "double", "name": "lama_bekerja"}]}'
+source: '{"tags": {"mlflow.user": "root", "mlflow.source.name": "/usr/local/bin/uvicorn",
+  "mlflow.source.type": "LOCAL"}}'
+source_type: code

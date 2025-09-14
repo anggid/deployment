@@ -1,0 +1,31 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Build Docker Images') {
+            steps {
+                echo "Building Docker images for API, MLflow, and Jenkins..."
+                sh 'docker-compose build'
+            }
+        }
+
+        stage('Start Services') {
+            steps {
+                echo "Starting all services with docker-compose..."
+                sh 'docker-compose up -d'
+            }
+        }
+
+        stage('Optional Tests') {
+            steps {
+                echo "Place your tests here (optional)"
+            }
+        }
+    }
+
+    post {
+        always {
+            echo "Pipeline finished."
+        }
+    }
+}

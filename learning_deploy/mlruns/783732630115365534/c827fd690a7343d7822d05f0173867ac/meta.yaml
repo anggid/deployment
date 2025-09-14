@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/c827fd690a7343d7822d05f0173867ac/artifacts
+end_time: 1757800662897
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: c827fd690a7343d7822d05f0173867ac
+run_name: inquisitive-duck-38
+run_uuid: c827fd690a7343d7822d05f0173867ac
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757800652669
+status: 3
+tags: []
+user_id: root

@@ -1,0 +1,9 @@
+[
+  {
+    "model_name": "train-rf",
+    "model_type": "rf",
+    "model_file": "train-rf.pkl",
+    "created_at": "2025-09-13_23-06-50",
+    "status": "trained"
+  }
+]

@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/c2810b4290204e54a675972f4646a010/artifacts
+end_time: 1757804810860
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: c2810b4290204e54a675972f4646a010
+run_name: overjoyed-ray-497
+run_uuid: c2810b4290204e54a675972f4646a010
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757804802106
+status: 3
+tags: []
+user_id: root

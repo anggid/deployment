@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/7158df6dbd504bca922d2bdffc6526fd/artifacts
+end_time: 1757798141614
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 7158df6dbd504bca922d2bdffc6526fd
+run_name: whimsical-rat-489
+run_uuid: 7158df6dbd504bca922d2bdffc6526fd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757798131901
+status: 3
+tags: []
+user_id: root

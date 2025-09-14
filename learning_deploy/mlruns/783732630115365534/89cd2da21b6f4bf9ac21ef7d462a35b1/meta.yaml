@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/89cd2da21b6f4bf9ac21ef7d462a35b1/artifacts
+end_time: 1757805020726
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 89cd2da21b6f4bf9ac21ef7d462a35b1
+run_name: clumsy-hen-85
+run_uuid: 89cd2da21b6f4bf9ac21ef7d462a35b1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757805011888
+status: 3
+tags: []
+user_id: root

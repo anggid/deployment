@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/e8c78d50f9ca485d80b99478c1eb3842/artifacts
+end_time: 1757807855080
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: e8c78d50f9ca485d80b99478c1eb3842
+run_name: angry-crow-734
+run_uuid: e8c78d50f9ca485d80b99478c1eb3842
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757807848059
+status: 3
+tags: []
+user_id: root

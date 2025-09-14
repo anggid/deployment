@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/2021d4a5e2ab4d1f869a79a603ca106f/artifacts
+end_time: 1757808212424
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 2021d4a5e2ab4d1f869a79a603ca106f
+run_name: enthused-crab-180
+run_uuid: 2021d4a5e2ab4d1f869a79a603ca106f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757808204320
+status: 3
+tags: []
+user_id: root

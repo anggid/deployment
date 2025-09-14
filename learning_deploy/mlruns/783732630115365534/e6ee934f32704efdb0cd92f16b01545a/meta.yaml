@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/e6ee934f32704efdb0cd92f16b01545a/artifacts
+end_time: 1757797616187
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: e6ee934f32704efdb0cd92f16b01545a
+run_name: efficient-mole-705
+run_uuid: e6ee934f32704efdb0cd92f16b01545a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757797606787
+status: 3
+tags: []
+user_id: root

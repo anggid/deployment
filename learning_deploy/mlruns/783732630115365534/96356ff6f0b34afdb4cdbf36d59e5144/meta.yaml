@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/96356ff6f0b34afdb4cdbf36d59e5144/artifacts
+end_time: 1757801264203
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 96356ff6f0b34afdb4cdbf36d59e5144
+run_name: shivering-quail-449
+run_uuid: 96356ff6f0b34afdb4cdbf36d59e5144
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757801254571
+status: 3
+tags: []
+user_id: root

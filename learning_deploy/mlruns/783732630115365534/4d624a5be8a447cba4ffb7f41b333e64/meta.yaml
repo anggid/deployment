@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/4d624a5be8a447cba4ffb7f41b333e64/artifacts
+end_time: 1757808032175
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 4d624a5be8a447cba4ffb7f41b333e64
+run_name: painted-fly-767
+run_uuid: 4d624a5be8a447cba4ffb7f41b333e64
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757808022366
+status: 3
+tags: []
+user_id: root

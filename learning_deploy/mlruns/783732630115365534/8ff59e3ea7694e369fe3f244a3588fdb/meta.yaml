@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/8ff59e3ea7694e369fe3f244a3588fdb/artifacts
+end_time: 1757805659361
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 8ff59e3ea7694e369fe3f244a3588fdb
+run_name: casual-turtle-437
+run_uuid: 8ff59e3ea7694e369fe3f244a3588fdb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757805651022
+status: 3
+tags: []
+user_id: root

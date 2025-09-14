@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/6a3ca4aeb6ce40c3b6b0075745ec4922/artifacts
+end_time: 1757801264203
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 6a3ca4aeb6ce40c3b6b0075745ec4922
+run_name: welcoming-stag-545
+run_uuid: 6a3ca4aeb6ce40c3b6b0075745ec4922
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757801254571
+status: 3
+tags: []
+user_id: root

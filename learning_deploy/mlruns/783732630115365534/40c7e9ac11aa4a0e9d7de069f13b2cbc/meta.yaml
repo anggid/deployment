@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/40c7e9ac11aa4a0e9d7de069f13b2cbc/artifacts
+end_time: 1757804418346
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 40c7e9ac11aa4a0e9d7de069f13b2cbc
+run_name: bouncy-slug-89
+run_uuid: 40c7e9ac11aa4a0e9d7de069f13b2cbc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757804408019
+status: 3
+tags: []
+user_id: root

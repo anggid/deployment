@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/0c5afd3258e94b359c71a908756d11ad/artifacts
+end_time: 1757805020726
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 0c5afd3258e94b359c71a908756d11ad
+run_name: powerful-gnat-299
+run_uuid: 0c5afd3258e94b359c71a908756d11ad
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757805011888
+status: 3
+tags: []
+user_id: root

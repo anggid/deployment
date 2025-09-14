@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/c4f06272ddc9496ebee6abf55980375b/artifacts
+end_time: 1757805977589
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: c4f06272ddc9496ebee6abf55980375b
+run_name: caring-whale-778
+run_uuid: c4f06272ddc9496ebee6abf55980375b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757805968671
+status: 3
+tags: []
+user_id: root

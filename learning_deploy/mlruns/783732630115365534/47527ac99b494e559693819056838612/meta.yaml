@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/47527ac99b494e559693819056838612/artifacts
+end_time: 1757807855080
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 47527ac99b494e559693819056838612
+run_name: bright-snake-538
+run_uuid: 47527ac99b494e559693819056838612
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757807848059
+status: 3
+tags: []
+user_id: root

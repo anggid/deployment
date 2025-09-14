@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/57914e6e788e47df8d13df188a11276b/artifacts
+end_time: 1757807479646
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 57914e6e788e47df8d13df188a11276b
+run_name: bright-perch-585
+run_uuid: 57914e6e788e47df8d13df188a11276b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757807471511
+status: 3
+tags: []
+user_id: root

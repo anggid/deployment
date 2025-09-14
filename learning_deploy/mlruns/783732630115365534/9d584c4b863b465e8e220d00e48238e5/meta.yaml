@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/9d584c4b863b465e8e220d00e48238e5/artifacts
+end_time: 1757804418088
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 9d584c4b863b465e8e220d00e48238e5
+run_name: languid-wren-137
+run_uuid: 9d584c4b863b465e8e220d00e48238e5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757804408019
+status: 3
+tags: []
+user_id: root

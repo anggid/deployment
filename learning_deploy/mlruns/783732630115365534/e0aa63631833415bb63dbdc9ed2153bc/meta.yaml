@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/e0aa63631833415bb63dbdc9ed2153bc/artifacts
+end_time: 1757800662897
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: e0aa63631833415bb63dbdc9ed2153bc
+run_name: aged-quail-181
+run_uuid: e0aa63631833415bb63dbdc9ed2153bc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757800652669
+status: 3
+tags: []
+user_id: root

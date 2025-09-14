@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/73eb3f22d0bf4f0cbeb70b7825afd0a1/artifacts
+end_time: 1757805659361
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 73eb3f22d0bf4f0cbeb70b7825afd0a1
+run_name: learned-roo-132
+run_uuid: 73eb3f22d0bf4f0cbeb70b7825afd0a1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757805651022
+status: 3
+tags: []
+user_id: root

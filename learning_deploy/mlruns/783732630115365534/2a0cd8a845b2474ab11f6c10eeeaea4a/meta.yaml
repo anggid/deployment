@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/2a0cd8a845b2474ab11f6c10eeeaea4a/artifacts
+end_time: 1757806671295
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 2a0cd8a845b2474ab11f6c10eeeaea4a
+run_name: vaunted-chimp-758
+run_uuid: 2a0cd8a845b2474ab11f6c10eeeaea4a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757806662597
+status: 3
+tags: []
+user_id: root

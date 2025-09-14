@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/8cc595b014d642bfa6a9f9bc16522f98/artifacts
+end_time: 1757807855080
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 8cc595b014d642bfa6a9f9bc16522f98
+run_name: orderly-robin-852
+run_uuid: 8cc595b014d642bfa6a9f9bc16522f98
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757807848059
+status: 3
+tags: []
+user_id: root

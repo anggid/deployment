@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/17de1e16666d4e8dba451db4f3d08946/artifacts
+end_time: 1757807827627
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 17de1e16666d4e8dba451db4f3d08946
+run_name: nebulous-croc-846
+run_uuid: 17de1e16666d4e8dba451db4f3d08946
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757807819810
+status: 3
+tags: []
+user_id: root

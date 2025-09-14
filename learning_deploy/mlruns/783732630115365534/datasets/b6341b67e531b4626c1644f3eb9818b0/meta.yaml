@@ -1,0 +1,9 @@
+digest: fbf69633
+name: dataset
+profile: '{"num_rows": 200, "num_elements": 1000}'
+schema: '{"mlflow_colspec": [{"type": "long", "name": "jenis_kelamin"}, {"type": "long",
+  "name": "kota"}, {"type": "long", "name": "pendapatan"}, {"type": "long", "name":
+  "lama_tinggal"}, {"type": "double", "name": "lama_bekerja"}]}'
+source: '{"tags": {"mlflow.user": "root", "mlflow.source.name": "/usr/local/bin/uvicorn",
+  "mlflow.source.type": "LOCAL"}}'
+source_type: code

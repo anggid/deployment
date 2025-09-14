@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/ebd4e3bf345c4fadb117f115bee49bc9/artifacts
+end_time: 1757808954060
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: ebd4e3bf345c4fadb117f115bee49bc9
+run_name: magnificent-cod-720
+run_uuid: ebd4e3bf345c4fadb117f115bee49bc9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757808945383
+status: 3
+tags: []
+user_id: root

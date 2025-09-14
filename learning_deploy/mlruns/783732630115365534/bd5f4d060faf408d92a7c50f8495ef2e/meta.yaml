@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/bd5f4d060faf408d92a7c50f8495ef2e/artifacts
+end_time: 1757807479646
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: bd5f4d060faf408d92a7c50f8495ef2e
+run_name: receptive-crane-888
+run_uuid: bd5f4d060faf408d92a7c50f8495ef2e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757807471511
+status: 3
+tags: []
+user_id: root

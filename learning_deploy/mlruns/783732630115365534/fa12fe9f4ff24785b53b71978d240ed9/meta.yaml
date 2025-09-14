@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/fa12fe9f4ff24785b53b71978d240ed9/artifacts
+end_time: 1757808953795
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: fa12fe9f4ff24785b53b71978d240ed9
+run_name: suave-rook-390
+run_uuid: fa12fe9f4ff24785b53b71978d240ed9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757808945383
+status: 3
+tags: []
+user_id: root

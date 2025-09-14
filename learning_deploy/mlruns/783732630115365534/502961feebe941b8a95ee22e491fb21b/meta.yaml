@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/502961feebe941b8a95ee22e491fb21b/artifacts
+end_time: 1757800662897
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 502961feebe941b8a95ee22e491fb21b
+run_name: nimble-shad-232
+run_uuid: 502961feebe941b8a95ee22e491fb21b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757800652669
+status: 3
+tags: []
+user_id: root

@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/602c13ba737a4088b9a392424425a68c/artifacts
+end_time: 1757805977589
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 602c13ba737a4088b9a392424425a68c
+run_name: clean-cub-328
+run_uuid: 602c13ba737a4088b9a392424425a68c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757805968671
+status: 3
+tags: []
+user_id: root

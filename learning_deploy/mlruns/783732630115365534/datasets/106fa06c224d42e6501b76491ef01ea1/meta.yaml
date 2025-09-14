@@ -1,0 +1,10 @@
+digest: 6a3e15c5
+name: dataset
+profile: '{"num_rows": 1, "num_elements": 7}'
+schema: '{"mlflow_colspec": [{"type": "float", "name": "jenis_kelamin_0"}, {"type":
+  "float", "name": "jenis_kelamin_1"}, {"type": "float", "name": "kota_0"}, {"type":
+  "float", "name": "kota_1"}, {"type": "float", "name": "pendapatan"}, {"type": "float",
+  "name": "lama_tinggal"}, {"type": "float", "name": "lama_bekerja"}]}'
+source: '{"tags": {"mlflow.user": "root", "mlflow.source.name": "/usr/local/bin/uvicorn",
+  "mlflow.source.type": "LOCAL"}}'
+source_type: code

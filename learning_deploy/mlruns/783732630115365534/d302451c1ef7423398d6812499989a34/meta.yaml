@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/d302451c1ef7423398d6812499989a34/artifacts
+end_time: 1757804810623
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: d302451c1ef7423398d6812499989a34
+run_name: powerful-eel-331
+run_uuid: d302451c1ef7423398d6812499989a34
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757804802106
+status: 3
+tags: []
+user_id: root

@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/97edffb49ab8419ead9b402e8dab39c1/artifacts
+end_time: 1757806344512
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: 97edffb49ab8419ead9b402e8dab39c1
+run_name: salty-shrew-298
+run_uuid: 97edffb49ab8419ead9b402e8dab39c1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757806336252
+status: 3
+tags: []
+user_id: root

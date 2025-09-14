@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/f311c02b8af44db9928893f0cb00c295/artifacts
+end_time: 1757806905964
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: f311c02b8af44db9928893f0cb00c295
+run_name: sneaky-donkey-743
+run_uuid: f311c02b8af44db9928893f0cb00c295
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757806897724
+status: 3
+tags: []
+user_id: root

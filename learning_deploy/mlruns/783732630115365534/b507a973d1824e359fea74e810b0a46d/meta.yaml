@@ -1,0 +1,15 @@
+artifact_uri: /app/mlruns/783732630115365534/b507a973d1824e359fea74e810b0a46d/artifacts
+end_time: 1757807878535
+entry_point_name: ''
+experiment_id: '783732630115365534'
+lifecycle_stage: active
+run_id: b507a973d1824e359fea74e810b0a46d
+run_name: luminous-turtle-760
+run_uuid: b507a973d1824e359fea74e810b0a46d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757807871914
+status: 3
+tags: []
+user_id: root
