@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+data:
+  API_PORT: "8000"
+  MLFLOW_PORT: "5001"
+  JENKINS_PORT: "8080"
+  MLFLOW_TRACKING_URI: "http://mlflow-service:5001"
