@@ -1,0 +1,6 @@
+artifact_location: file:///Users/anggidwifiani/Downloads/latihan_production/project_ci_cd_mlflow/mlruns/740932400141617444
+creation_time: 1780635349956
+experiment_id: '740932400141617444'
+last_update_time: 1780635349956
+lifecycle_stage: active
+name: sales_linear_regression_grid

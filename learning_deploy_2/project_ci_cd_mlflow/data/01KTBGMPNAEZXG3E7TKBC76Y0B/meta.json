@@ -1,0 +1,18 @@
+{
+	"ulid": "01KTBGMPNAEZXG3E7TKBC76Y0B",
+	"minTime": 1780639203776,
+	"maxTime": 1780646400000,
+	"stats": {
+		"numSamples": 1150,
+		"numFloatSamples": 1150,
+		"numSeries": 5,
+		"numChunks": 11
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01KTBGMPNAEZXG3E7TKBC76Y0B"
+		]
+	},
+	"version": 1
+}

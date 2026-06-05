@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/anggidwifiani/Downloads/latihan_production/project_ci_cd_mlflow/mlruns/740932400141617444/ff30698630254c0abc235b72ca58dd8b/artifacts
+end_time: 1780635354637
+entry_point_name: ''
+experiment_id: '740932400141617444'
+lifecycle_stage: active
+run_id: ff30698630254c0abc235b72ca58dd8b
+run_name: delightful-newt-609
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780635350025
+status: 3
+tags: []
+user_id: anggidwifiani

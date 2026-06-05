@@ -1,0 +1,18 @@
+{
+	"ulid": "01KTA80TS2ABS1994ZHWB5X71X",
+	"minTime": 1780596835361,
+	"maxTime": 1780603200000,
+	"stats": {
+		"numSamples": 1092,
+		"numFloatSamples": 1092,
+		"numSeries": 42,
+		"numChunks": 42
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01KTA80TS2ABS1994ZHWB5X71X"
+		]
+	},
+	"version": 1
+}
